@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- SEO -->
+  <title>
+    Contacto y Presupuestos de Desarrollo Web | Desarrollo Web Amir
+  </title>
+
+  <meta name="description"
+    content="Solicitá un presupuesto para tu página web, tienda online, sistema de turnos o portfolio profesional en Argentina. Contactanos por WhatsApp, correo o formulario." />
+
+  <link rel="canonical" href="https://desarrollowebamir.com.ar/pages/contacto.html" />
+
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#111827" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="Desarrollo Web Amir" />
+  <meta property="og:url" content="https://desarrollowebamir.com.ar/pages/contacto.html" />
+  <meta property="og:title" content="Contacto y Presupuestos de Desarrollo Web | Desarrollo Web Amir" />
+  <meta property="og:description"
+    content="Contactanos y solicitá un presupuesto para desarrollar tu página web, tienda online, sistema de turnos o portfolio personalizado." />
+  <meta property="og:image" content="https://desarrollowebamir.com.ar/img/og-desarrollowebamir.png" />
+  <meta property="og:image:alt"
+    content="Desarrollo Web Amir - Diseño web profesional, tiendas online y sistemas de turnos" />
+  <meta property="og:image:type" content="image/png" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="../img/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/analytics.css" />
+  <script defer src="../js/analytics.js"></script>
+</head>
+
+<body>
+  <header>
+    <nav class="gradiente navbar navbar-expand-xl bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html">
+          <h1>Servicios Amir y Cris</h1>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+          <div class="navbar-nav">
+            <a class="nav-link" href="../index.html">Inicio</a>
+            <a class="nav-link" href="./nosotros.html">Nosotros</a>
+            <a class="nav-link nav-link-destacado" href="./loquehacemos.html">Nuestros proyectos</a>
+            <div class="nav-item dropdown"><button type="button" class="nav-link dropdown-toggle"
+                data-bs-toggle="dropdown" aria-expanded="false">Servicios</button>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="../servicios/diseno-web.html">Diseño web</a></li>
+                <li><a class="dropdown-item" href="../servicios/tiendas-online.html">Tiendas online</a></li>
+                <li><a class="dropdown-item" href="../servicios/sistemas-de-turnos.html">Sistemas de turnos</a></li>
+                <li><a class="dropdown-item" href="../servicios/portfolios.html">Portfolios profesionales</a></li>
+                <li><a class="dropdown-item" href="../servicios/mantenimiento-web.html">Mantenimiento web</a></li>
+              </ul>
+            </div>
+            <a class="nav-link active" aria-current="page" href="./contacto.html">Contacto</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="cuerpo">
+    <h2 class="text-center pensando_texto text-danger p-5">
+      Pedí tu presupuesto sin compromiso
+    </h2>
+    <section>
+      <form id="contactForm" class="text-white pensando_texto row w-100 p-3 g-3"
+        action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="26cd1c52-6d24-479a-b241-d4a52fab2062" />
+        <input type="hidden" name="subject" value="Nueva consulta desde la web - Servicios Amir y Cris" />
+        <input type="hidden" name="from_name" value="Web Servicios Amir y Cris" />
+        <input type="checkbox" name="botcheck" class="d-none" tabindex="-1" autocomplete="off" />
+        <div class="col-12">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" name="nombre" id="nombre" autocomplete="name" required
+            placeholder="¿Cómo te llamás?" />
+          <p class="form-error" aria-live="polite" id="validar_nombre"></p>
+        </div>
+        <div class="col-md-6">
+          <label for="correo_electronico" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="correo_electronico" name="email" autocomplete="email"
+            placeholder="tucorreo@ejemplo.com" />
+          <p class="form-error" aria-live="polite" id="validar_correo"></p>
+        </div>
+        <div class="col-md-6">
+          <label for="telefono" class="form-label">WhatsApp <span class="form-opcional">(opcional)</span></label>
+          <input type="tel" name="whatsapp" class="form-control" id="telefono" autocomplete="tel"
+            placeholder="Ej: 11 1234-5678" />
+          <p class="form-error" aria-live="polite" id="validar_telefono"></p>
+        </div>
+        <p class="col-12 form-ayuda mt-0">
+          Dejanos tu correo o tu WhatsApp para poder responderte.
+        </p>
+        <div class="col-12">
+          <label for="servicio" class="form-label">¿Qué necesitás?</label>
+          <select id="servicio" name="servicio" class="form-select" required>
+            <option value="" selected disabled>Elegí un servicio</option>
+            <option>Página web</option>
+            <option>Tienda online</option>
+            <option>Central de turnos</option>
+            <option>Portfolio a medida</option>
+            <option>Mantenimiento o mejoras de mi sitio</option>
+            <option>Otro</option>
+          </select>
+          <p class="form-error" aria-live="polite" id="validar_servicio"></p>
+        </div>
+        <div class="col-12">
+          <label for="comentarios" class="form-label">Contanos tu idea</label>
+          <textarea name="mensaje" maxlength="1000"
+            placeholder="Por ejemplo: tengo un consultorio y quiero que mis pacientes saquen turno online."
+            class="form-control" id="comentarios" rows="5"></textarea>
+          <p class="form-error" aria-live="polite" id="validar_comentarios"></p>
+        </div>
+        <p id="estado_envio" class="col-12 text-center mb-0" aria-live="polite"></p>
+        <div class="col-12 d-flex flex-wrap justify-content-center">
+          <button type="submit" id="boton_enviar" class="btn btn-primary btn-lg m-2">
+            Pedir presupuesto
+          </button>
+          <a href="https://wa.me/5491136260941?text=Hola%2C%20quiero%20pedir%20un%20presupuesto" target="_blank"
+            rel="noopener noreferrer" class="btn btn-success btn-lg m-2">Escribinos por WhatsApp</a>
+        </div>
+        <p class="col-12 text-center form-ayuda mb-0">
+          Te respondemos en menos de 24 hs. Tus datos solo se usan para
+          contestar tu consulta.
+        </p>
+      </form>
+    </section>
+    <h2 class="text-center pensando_texto text-danger p-5">
+      Estamos en Capital Federal: Núñez y San Nicolás
+    </h2>
+    <section class="cuerpo__mapa">
+      <iframe title="Mapa de Núñez, Buenos Aires"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26291.418179545!2d-58.48169415121156!3d-34.54273567045136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb420f6902f33%3A0x319825d17bcaba0d!2sN%C3%BA%C3%B1ez%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1783739419119!5m2!1ses-419!2sar"
+        width="600" height="450" allowfullscreen="" loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <iframe title="Mapa de San Nicolás, Buenos Aires"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26272.076384096974!2d-58.40089095107344!3d-34.6039200690437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccacf8f55dcf5%3A0xd073935716337382!2sSan%20Nicol%C3%A1s%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1783739332384!5m2!1ses-419!2sar"
+        width="600" height="450" allowfullscreen="" loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </section>
+    <section class="cuerpo__icono">
+      <div class="cuerpo__icono__position">
+        <a class="cuerpo__icono__position__link" title="WhatsApp" target="_blank" rel="noopener noreferrer"
+          href="https://wa.me/5491136260941"><img class="cuerpo__icono__position__imagen" src="../img/whatsapp.webp"
+            alt="WhatsApp" width="62" height="62" /></a>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="gradiente pie__caja">
+      <div class="pie__caja__redessociales">
+        <h3 class="pie__caja__titulo">Seguinos en nuestras redes sociales</h3>
+        <div class="redessociales">
+          <a class="pie__caja__ruta" href="https://www.linkedin.com/in/cristian-alejandro-nasso/" target="_blank"
+            rel="noopener noreferrer"><img class="pie__caja__imagen" loading="lazy" width="54" height="54"
+              src="../img/linkedin.webp" title="Conoce mi LinkedIn" alt="LinkedIn" /></a>
+          <a class="pie__caja__ruta" href="https://www.instagram.com/desarrollowebamir/" target="_blank"
+            rel="noopener noreferrer"><img class="pie__caja__imagen" loading="lazy" width="54" height="54"
+              src="../img/instagram.webp" title="Conoce mi Instagram" alt="Instagram" /></a>
+          <a class="pie__caja__ruta" href="https://x.com/desarrolloamir" target="_blank" rel="noopener noreferrer"><img
+              class="pie__caja__imagen" loading="lazy" width="54" height="54" src="../img/x.webp" title="Conoce mi X"
+              alt="X" /></a>
+        </div>
+        <p>
+          © 2026 Servicios Amir y Cris.<br />Todos los derechos reservados.
+        </p>
+      </div>
+      <div class="pie__caja__datos" id="contacto"></div>
+    </div>
+    <div class="amir-privacy-footer"><a href="../pages/privacidad.html">Política de privacidad y cookies</a></div>
+  </footer>
+  <div class="modal fade" id="modalExito" tabindex="-1" aria-labelledby="modalExitoTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-white">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalExitoTitulo">Mensaje enviado</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          ✅ ¡Gracias por escribirnos! Recibimos tu consulta y te vamos a
+          responder a la brevedad.
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="../js/validar.js"></script>
+  <script src="../js/firma.js"></script>
+</body>
+
+</html>

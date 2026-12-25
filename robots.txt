@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://desarrollowebamir.com.ar/sitemap.xml

@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Unificar la URL de inicio sin afectar la resolución interna
+RewriteCond %{THE_REQUEST} \s/+index\.html(?:[?\s]) [NC]
+RewriteRule ^index\.html$ https://desarrollowebamir.com.ar/ [R=301,L]
+
+# Redireccionar www a sin www
+RewriteCond %{HTTP_HOST} ^www\.desarrollowebamir\.com\.ar$ [NC]
+RewriteRule ^(.*)$ https://desarrollowebamir.com.ar/$1 [R=301,L]
+
+# Redireccionar la antigua pagina Nosotros
+Redirect 301 /pages/acercadenosotros.html https://desarrollowebamir.com.ar/pages/nosotros.html
